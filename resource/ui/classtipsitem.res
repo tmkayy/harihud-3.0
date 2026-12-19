@@ -21,11 +21,26 @@
 			"fieldName"		"TipIcon"
 			"xpos"			"0"
 			"ypos"			"4"
+			"wide"			"0"		// hidden: the game's icon (stock bullet / achievement picture)
+			"tall"			"0"
+			"visible"		"1"
+			"enabled"		"1"
+			"scaleimage"	"1"
+		}
+
+		"TipBunny"	// bunny bullet from replay/thumbnails so it also shows on sv_pure servers
+		{
+			"ControlName"	"ImagePanel"
+			"fieldName"		"TipBunny"
+			"xpos"			"0"
+			"ypos"			"4"
 			"wide"			"16"
 			"tall"			"16"
 			"visible"		"1"
 			"enabled"		"1"
+			"mouseinputenabled"	"0"
 			"scaleimage"	"1"
+			"image"			"replay/thumbnails/bunny_calm"
 		}
 				
 		"TipLabel"

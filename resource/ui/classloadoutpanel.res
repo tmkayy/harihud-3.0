@@ -352,6 +352,10 @@
 			"armedBgColor_override" 	"46 43 42 0"
 			"selectedBgColor_override" 	"46 43 42 0"
 			"depressedBgColor_override" "46 43 42 0"
+			"defaultFgColor_override"	"TanLight"
+			"armedFgColor_override"		"Positive"
+			"selectedFgColor_override"	"TanLight"
+			"depressedFgColor_override"	"Positive"
 		}
 	}
 	

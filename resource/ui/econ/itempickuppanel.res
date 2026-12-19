@@ -327,8 +327,8 @@
 		"armedBgColor_override" "Negative"
 		"depressedBgColor_override" "Negative"
 			
-		"image_drawcolor"	"black_bright_hari"		
-		"image_armedcolor"	"black_bright_hari"		
+		"image_drawcolor"	"27 27 27 255"		
+		"image_armedcolor"	"27 27 27 255"		
 		
 		"SubImage"
 		{
